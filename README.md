@@ -16,7 +16,6 @@ An AI-powered storytelling app that turns your character and setting into a shor
 📦 **Installation**
 ```bash
 # Clone the repository
-git clone https://github.com/nkprajapati01/storygenai
 cd story-generator
 ```
 # Install dependencies
@@ -36,6 +35,7 @@ Once upon a time, in a futuristic city, there was a small robot named Arti who l
 
 
 *Made with ❤️ to inspire creativity through code.
+*By Utkarsh Pandey.
 
 📄 **License**
 This project is open-source and available under the MIT License.
